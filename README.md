@@ -12,7 +12,7 @@ red planet's surface.
 Omarchy can install a theme straight from a git repository:
 
 ```bash
-omarchy theme install https://github.com/bjorksander-netizen/omarchy-mars-theme.git
+omarchy theme install https://github.com/K1LlANN/omarchy-mars-theme.git
 ```
 
 The theme is cloned into `~/.config/omarchy/themes/mars` and applied
@@ -31,7 +31,7 @@ omarchy theme switcher
 ### Manual install
 
 ```bash
-git clone https://github.com/bjorksander-netizen/omarchy-mars-theme.git \
+git clone https://github.com/K1LlANN/omarchy-mars-theme.git \
   ~/.config/omarchy/themes/mars
 omarchy theme set mars
 ```
@@ -39,7 +39,7 @@ omarchy theme set mars
 ### Bahasa Indonesia
 
 ```bash
-omarchy theme install https://github.com/bjorksander-netizen/omarchy-mars-theme.git
+omarchy theme install https://github.com/K1LlANN/omarchy-mars-theme.git
 ```
 
 Omarchy akan meng-clone tema ini ke `~/.config/omarchy/themes/mars` dan
